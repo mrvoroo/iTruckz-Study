@@ -11,4 +11,5 @@ Settings ← Pages ← Deploy from a branch ← `main` ← `/ (root)` ← Save.
 
 ## الملفات
 - `index.html` التصميم · `study.js` البيانات والرسوم والحاسبات · `vendor/` مكتبات GSAP وLenis
+- `plan/PLAN.md` الخطة المعتمدة وخطة التنفيذ · `plan/iTruckz-Execution-Tracker.xlsx` ملف المتابعة
 - `research-2026-12-04.md` ملاحظات البحث ومصادر الأسعار
